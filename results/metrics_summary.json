@@ -1,0 +1,57 @@
+{
+  "sensor_config": {
+    "dt_s": 0.5,
+    "duration_s": 120.0,
+    "sigma_r_m": 15.0,
+    "sigma_theta_deg": 0.3,
+    "sigma_r_dot_mps": 1.5
+  },
+  "n_monte_carlo_runs": 100,
+  "raw_measurement_pos_rmse_m": 110.83917800584422,
+  "anees_95pct_bounds_4dof": [
+    3.4648176536291464,
+    4.5730548196606495
+  ],
+  "filters": {
+    "AlphaBetaGamma": {
+      "overall_pos_rmse_m": 79.3241313389458,
+      "overall_vel_rmse_mps": 76.7630242011756,
+      "peak_maneuver_pos_rmse_m": 123.22754804550708,
+      "mean_anees_4d": null,
+      "anees_in_95pct_bounds_ratio": 0.0,
+      "cpu_latency_us_per_scan": 19.977433376576908
+    },
+    "CMKF": {
+      "overall_pos_rmse_m": 151.0332232050277,
+      "overall_vel_rmse_mps": 74.316058791597,
+      "peak_maneuver_pos_rmse_m": 451.9810946341927,
+      "mean_anees_4d": 25.88658219421847,
+      "anees_in_95pct_bounds_ratio": 4.583333333333333,
+      "cpu_latency_us_per_scan": 98.09023333643079
+    },
+    "EKF_CV": {
+      "overall_pos_rmse_m": 219.4471327494852,
+      "overall_vel_rmse_mps": 80.4912962560762,
+      "peak_maneuver_pos_rmse_m": 663.882647567683,
+      "mean_anees_4d": 66.23265985861427,
+      "anees_in_95pct_bounds_ratio": 12.083333333333334,
+      "cpu_latency_us_per_scan": 102.67623748647263
+    },
+    "UKF_CT": {
+      "overall_pos_rmse_m": 50.986769869337365,
+      "overall_vel_rmse_mps": 31.406156412152296,
+      "peak_maneuver_pos_rmse_m": 84.0174167572718,
+      "mean_anees_4d": 3.1358746287413695,
+      "anees_in_95pct_bounds_ratio": 17.083333333333332,
+      "cpu_latency_us_per_scan": 494.2275333451107
+    },
+    "IMM_UKF": {
+      "overall_pos_rmse_m": 56.91490199335549,
+      "overall_vel_rmse_mps": 39.317506938644925,
+      "peak_maneuver_pos_rmse_m": 120.08265808730496,
+      "mean_anees_4d": 3.9403617485589013,
+      "anees_in_95pct_bounds_ratio": 13.333333333333334,
+      "cpu_latency_us_per_scan": 1658.346929128432
+    }
+  }
+}
